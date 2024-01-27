@@ -1,0 +1,20 @@
+# Masterliste als GeoJSON bereitstellen
+## Manuell 
+### Als CSV Datei speichern
+* gehe zu Masterlist Blatt "RadlVorrangNetz_MunichWays": https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing
+* Menü "Datei" > "Herunterladen" > "Kommagetrennte Werte (CSV)"
+* lokal speichern
+
+### mit QGIS CSV in geoJSON umwandeln
+* Öffne QGIS: https://github.com/MunichWays/QGIS/wiki/getting-started
+* QGIS (version 3.34.2-Prizren):
+* Strg+Umschlt+T = Menü "Layer" > "Layer hinzufügen" > "Getrennte Textdatei als Layer hinzufügen"
+* lokale csv Datei auswählen, Geometriedefinition: "Well-Known-Text (WKT)" Typ:"bestimmen"
+* Button unten "Hinzufügen"
+* importierten Layer mit **rechter Maustaste** anklicken
+* "Export" > "Objekt speichern als" wählen
+* Format GeoJSON ist voreingestellt, sonst auswählen
+* "Dateiname" samt Speicherort wählen
+
+# How to use App Masterliste
+* to do
