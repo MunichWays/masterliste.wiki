@@ -1,7 +1,7 @@
 # Masterliste als GeoJSON bereitstellen
 ## Manuell 
 ### Als CSV Datei speichern
-* gehe zu Masterlist Blatt "RadlVorrangNetz_MunichWays": https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing
+* gehe zu Masterliste Blatt "RadlVorrangNetz_MunichWays": https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing
 * Menü "Datei" > "Herunterladen" > "Kommagetrennte Werte (CSV)"
 * lokal speichern
 
@@ -13,7 +13,7 @@
 * Button unten "Hinzufügen"
 * importierten Layer mit **rechter Maustaste** anklicken
 * "Export" > "Objekt speichern als" wählen
-* Format GeoJSON ist voreingestellt, sonst auswählen
+* Format "GeoJSON" ~~("GeoJSON - Umbruch getrennt" (.geojsonl) für BigQuery hat nicht funktioniert)~~
 * "Dateiname" samt Speicherort wählen
 
 # How to use App Masterliste
