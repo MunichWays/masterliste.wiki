@@ -1,54 +1,41 @@
---------------------------------------------------
-Reihenfolge und Namen der Felder
---------------------------------------------------
-RadlVorrang-Netz neuer Standard
---------------------------------
-1 osm_id
-2 class_bicycle as 'class_bicycle' (Happy Bike Level) (als case Übersetzung siehe unten, Beispiel "2 = gemütlich = grün"
-3 osm_name
-4 osm_smoothness as 'osm_smoothness (Ebenheit)'	
-5 osm_surface as 'osm_surface (Oberfläche)'
-6 osm_bicycle	
-7 osm_highway as 'osm_highway (Straßentyp)'	
-8 osm_lit as 'osm_lit (beleuchtet)'	
-9 osm_width	as 'osm_width (Breite)'
-10 osm_access as 'osm_access (Zugang)'
+# Reihenfolge und Namen der Felder
+## RadlVorrang-Netz neuer Standard
+* 1 osm_id
+* 2 class_bicycle as 'class_bicycle' (Happy Bike Level) - als case Übersetzung siehe unten, Beispiel "2 = gemütlich = grün"
+* 3 osm_name
+* 4 osm_smoothness as 'osm_smoothness (Ebenheit)'	
+* 5 osm_surface as 'osm_surface (Oberfläche)'
+* 6 osm_bicycle	
+* 7 osm_highway as 'osm_highway (Straßentyp)'	
+* 8 osm_lit as 'osm_lit (beleuchtet)'	
+* 9 osm_width	as 'osm_width (Breite)'
+* 10 osm_access as 'osm_access (Zugang)'
+
 --> osm 10 Felder
 
-1  MunichWays_Id	
-2  MunichWays_Name	
-3  Strecken_Link
-4  Ist_Radlvorrang_Netz
-5  Ist_Situation	
-6  Mapillary_Link
-7  Beschreibung  	
-8  Soll_Massnahmen	
-9  Massnahmen_Kategorie_Link
-10 Netztyp_Plan 	
-11 Netztyp_Ziel	
-12 Status_Umsetzung	
-13 Bezirk_Link	
-14 Neuralgischer_Punkt	
-15 Links
+* 1  MunichWays_Id	
+* 2  MunichWays_Name	
+* 3  Strecken_Link
+* 4  Ist_Radlvorrang_Netz
+* 5  Ist_Situation	
+* 6  Mapillary_Link
+* 7  Beschreibung  	
+* 8  Soll_Massnahmen	
+* 9  Massnahmen_Kategorie_Link
+* 10 Netztyp_Plan 	
+* 11 Netztyp_Ziel	
+* 12 Status_Umsetzung	
+* 13 Bezirk_Link	
+* 14 Neuralgischer_Punkt	
+* 15 Links
+
 --> MW 15 Felder
 
 --> 26 Felder
 
---------------------------------------------------
-Code app masterliste
---------------------------------------------------
-neu:
-munichwaysStrecke
-munichwaysNetztypPlan
-munichwaysNetztypZiel
+## Code app masterliste
 
-munichwaysMassnahmen_Kategorie
-
-munichwaysstatus_umsetzung
-munichwaysbezirk_link
-munichwaysNeuralgischer_Punkt
-munichwayslinks
-----
+```Java
 properties: {
           osm_tags: feature.get("tags"),
           osm_id: feature.get("way"),
@@ -69,10 +56,11 @@ properties: {
           munichways_neuralgic_point: munichwaysNeuralgischerPunkt,
           munichways_links: munichwaysLinks,
           munichways_mw_rv_route: munichwaysMwRvStrecke
---------------------------------------------------
-Carto		  
---------------------------------------------------
+```
 
+## Carto	
+	  
+```SQL
 select irm.geom
 , irm.osm_id
 , case when irm.osm_class_bicycle=3 then '3 = hervorragend = grün'
@@ -109,9 +97,11 @@ select irm.geom
 , irm.munichways_neuralgic_point
 , irm.munichways_links
 from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20` irm
-----------
-Info Panel
-----------
+```
+
+### Carto Info Panel
+
+```HTML
 <div class="CDB-SidePanelContent">
   <dl>
     <div>
@@ -170,41 +160,20 @@ Info Panel
     </div>
   </dl>
 </div>
+```
 
---------------------------------------------------
-App MunichWays
---------------------------------------------------
-2>1 Name
-4>2 Mapillary Vorschaubild
-5>3 streckenLink label: "Strecke"
-4 Ist-Situation
-4 Happy Bike Level
-5 Soll-Maßnahmen
-6 Maßnahmen-Kategorie
-7 Beschreibung
-1>8 Munichways-Id
-9 Status-Umsetzung
-10 Bezirk
-11 Link
+## App MunichWays
+* 1 Name
+* 2 Mapillary Vorschaubild
+* 3 streckenLink label: "Strecke"
+* 4 Ist-Situation
+* 4 Happy Bike Level
+* 5 Soll-Maßnahmen
+* 6 Maßnahmen-Kategorie
+* 7 Beschreibung
+* 8 Munichways-Id
+* 9 Status-Umsetzung
+* 10 Bezirk
+* 11 Link
 
---------------------------------------------------
-alt Wiki
---------------------------------------------------
-Standard Karte RadlVorrang-Netz
-name
-strassenansicht_klick_mich
-Strecken_Link as Strecke
-Netztyp_Plan
-Netztyp_Ziel
-ist_situation
-happy_bike_level (auch in Legende und Style für die Farbe verwendet)
-soll_massnahmen
-massnahmen_kategorie_link as massnahmen_kategorie
-beschreibung
-munichways_id
-status_umsetzung
-bezirk_link as Bezirk
-neuralgischer_punkt
-links
-----
 MW_RV_Strecke as IST_RadlVorrangNetz (ungleich '-' = Filter IST RadlVorrang-Netz)
