@@ -103,7 +103,12 @@ from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20` irm
 
 ```HTML
 <div class="CDB-SidePanelContent">
+  <div>{{munichways_name}}</div>
   <dl>
+    <div>
+    <dt>Straßenansicht klick mich</dt>
+      <a target="_blank" href="{{munichways_mapillary_link}}"> <img width="175" src="https://www.munichways.de/img/Mapillary_Split_Odeonsplatz.png"></a>
+    </div>
     <div>
       <dt>osm_id</dt>
       <dd>{{osm_id}}</dd>
@@ -138,7 +143,7 @@ from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20` irm
       <dt>Ist_Situation</dt>
       <dd>{{Ist_Situation}}</dd>
       <dt>Mapillary_Link</dt>
-      <a target="_blank" href="{{munichways_mapillary_link}}">Mapillary Straßenansicht</a>
+      <dd><a target="_blank" href="{{munichways_mapillary_link}}">Mapillary Straßenansicht</a></dd>
       <dt>Beschreibung</dt>
       <dd>{{Beschreibung}}</dd>
       <dt>Soll_Massahmen</dt>
