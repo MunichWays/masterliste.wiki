@@ -31,7 +31,7 @@
 
 --> MW 15 Felder
 
---> 26 Felder
+--> 25 Felder
 
 ## Code app masterliste
 
