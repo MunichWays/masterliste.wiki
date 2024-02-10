@@ -61,42 +61,42 @@ properties: {
 ## Carto	
 	  
 ```SQL
-select irm.geom
-, irm.osm_id
-, case when irm.osm_class_bicycle=3 then '3 = hervorragend = grün'
-       when irm.osm_class_bicycle=2 then '2 = gemütlich = grün'
-       when irm.osm_class_bicycle=1 then '1 = durchschnittlich = gelb'
-       when irm.osm_class_bicycle=0 then '0 = keine Aussage'
-       when irm.osm_class_bicycle=-1 then '-1 = stressig = rot'
-       when irm.osm_class_bicycle=-2 then '-2 = sehr stressig = schwarz'
-       when irm.osm_class_bicycle=-3 then '-3 = Unter allen Umständen vermeiden = schwarz'
-       when irm.osm_class_bicycle is null then ''
+select geom
+, osm_id
+, case when osm_class_bicycle=3 then '3 = hervorragend = grün'
+       when osm_class_bicycle=2 then '2 = gemütlich = grün'
+       when osm_class_bicycle=1 then '1 = durchschnittlich = gelb'
+       when osm_class_bicycle=0 then '0 = keine Aussage'
+       when osm_class_bicycle=-1 then '-1 = stressig = rot'
+       when osm_class_bicycle=-2 then '-2 = sehr stressig = schwarz'
+       when osm_class_bicycle=-3 then '-3 = Unter allen Umständen vermeiden = schwarz'
+       when osm_class_bicycle is null then ''
   else 'ungültiger Wert'
   End class_bicycle
-, irm.osm_name
-, irm.osm_smoothness	
-, irm.osm_surface
-, irm.osm_bicycle
+, osm_name
+, osm_smoothness	
+, osm_surface
+, osm_bicycle
 , osm_highway
-, irm.osm_lit
+, osm_lit
 , osm_width
-, irm.access 
-, irm.munichways_id
-, irm.munichways_name
-, irm.munichways_route_link
-, irm.munichways_mw_rv_route
-, irm.munichways_current
-, irm.munichways_mapillary_link
-, irm.munichways_description
-, irm.munichways_target
-, irm.munichways_measure_category_link
-, irm.munichways_net_type_plan
-, irm.munichways_net_type_target
-, irm.munichways_status_implementation
-, irm.munichways_district_link
-, irm.munichways_neuralgic_point
-, irm.munichways_links
-from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20` irm
+, access 
+, munichways_id
+, munichways_name
+, munichways_route_link
+, munichways_mw_rv_route
+, munichways_current
+, munichways_mapillary_link
+, munichways_description
+, munichways_target
+, munichways_measure_category_link
+, munichways_net_type_plan
+, munichways_net_type_target
+, munichways_status_implementation
+, munichways_district_link
+, munichways_neuralgic_point
+, munichways_links
+from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20`
 ```
 
 ### Carto Info Panel
