@@ -7,6 +7,7 @@
 * klicke im Terminal auf einen der beiden Links. Available on:
   http://192.168.178.20:8080
   http://127.0.0.1:8080
+* Du benötigst ggf. Berechtigung für die MunichWays Masterliste, Frage bei uns nach.
 
 
 ## geoJSON Datei erstellen 
