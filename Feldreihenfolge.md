@@ -5,7 +5,7 @@
 * 3 osm_name
 * 4 osm_smoothness as 'osm_smoothness (Ebenheit)'	
 * 5 osm_surface as 'osm_surface (Oberfläche)'
-* 6 osm_bicycle	
+* 6 osm_bicycle	(Erlaubnis)
 * 7 osm_highway as 'osm_highway (Straßentyp)'	
 * 8 osm_lit as 'osm_lit (beleuchtet)'	
 * 9 osm_width	as 'osm_width (Breite)'
@@ -110,57 +110,57 @@ from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20`
       <a target="_blank" href="{{munichways_mapillary_link}}"> <img width="175" src="https://www.munichways.de/img/Mapillary_Split_Odeonsplatz.png"></a>
     </div>
     <div>
-      <dt>osm_id</dt>
+      <dt>OSM ID:</dt>
       <dd>{{osm_id}}</dd>
-      <dt>class_bicycle (Happy Bike Level)</dt>
+      <dt>class_bicycle (Happy Bike Level):</dt>
       <dd>{{class_bicycle}}</dd>
-      <dt>osm_name</dt>
+      <dt>OSM  Name:</dt>
       <dd>{{osm_name}}</dd>
-      <dt>osm_smoothness (Ebenheit)</dt>
+      <dt>OSM  Smoothness (Ebenheit):</dt>
       <dd>{{osm_smoothness}}</dd>
-      <dt>osm_surface (Oberfläche)</dt>
+      <dt>OSM Surface (Oberfläche):</dt>
       <dd>{{osm_surface}}</dd>
-      <dt>osm_bicycle</dt>
+      <dt>OSM bicycle (Erlaubnis):</dt>
       <dd>{{osm_bicycle}}</dd>
-      <dt>osm_highway (Straßentyp)</dt>
+      <dt>OSM Highway (Straßentyp):</dt>
       <dd>{{osm_highway}}</dd>
-      <dt>osm_lit (beleuchtet)</dt>
+      <dt>OSM Lit (beleuchtet):</dt>
       <dd>{{osm_lit}}</dd>
-      <dt>osm_width (Breite)</dt>
+      <dt>OSM Width (Breite):</dt>
       <dd>{{osm_width}}</dd>
-	    <dt>osm_access (Zugang)</dt>
+      <dt>OSM Access (Zugang):</dt>
       <dd>{{osm_access}}</dd>
     </div>
     <div>
-      <dt>MunichWays_Id</dt>
+      <dt>MunichWays ID:</dt>
       <dd>{{munichways_id}}</dd>
-      <dt>MunichWays_Name</dt>
+      <dt>MunichWays Name:</dt>
       <dd>{{munichways_name}}</dd>
-      <dt>Strecken_Link</dt>
+      <dt>Strecken Link:</dt>
       <dd>{{munichways_route_link}}</dd>
-      <dt>Ist_Radlvorrang_Netz</dt>
+      <dt>Ist Radlvorrang Netz:</dt>
       <dd>{{munichways_mw_rv_route}}</dd>
-      <dt>Ist_Situation</dt>
+      <dt>Ist Situation:</dt>
       <dd>{{Ist_Situation}}</dd>
-      <dt>Mapillary_Link</dt>
+      <dt>Mapillary Link:</dt>
       <dd><a target="_blank" href="{{munichways_mapillary_link}}">Mapillary Straßenansicht</a></dd>
-      <dt>Beschreibung</dt>
+      <dt>Beschreibung:</dt>
       <dd>{{Beschreibung}}</dd>
-      <dt>Soll_Massahmen</dt>
+      <dt>Soll Massahmen:</dt>
       <dd>{{Soll_Massahmen}}</dd>
-      <dt>Massnahmen_Kategorie_Link</dt>
+      <dt>Massnahmen Kategorie Link:</dt>
       <dd>{{munichways_measure_category_link}}</dd>
-      <dt>Netztyp_Plan</dt>
+      <dt>Netztyp Plan:</dt>
       <dd>{{munichways_net_type_plan}}</dd>
-      <dt>Netztyp_Ziel</dt>
+      <dt>Netztyp Ziel:</dt>
       <dd>{{munichways_net_type_target}}</dd>
-      <dt>Status_Umsetzung</dt>
+      <dt>Status Umsetzung:</dt>
       <dd>{{munichways_status_implementation}}</dd>
-      <dt>Bezirk_Link</dt>
+      <dt>Bezirk Link:</dt>
       <dd>{{munichways_district_link}}</dd>
-      <dt>Neuralgischer_Punkt</dt>
+      <dt>Neuralgischer Punkt:</dt>
       <dd>{{munichways_neuralgic_point}}</dd>
-      <dt>Links</dt>
+      <dt>Links:</dt>
       <dd>{{munichways_links}}</dd>
     </div>
   </dl>
