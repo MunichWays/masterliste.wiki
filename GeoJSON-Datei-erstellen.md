@@ -6,9 +6,30 @@
 * kopieren und nach `node create_geojson.mjs` mit einem Leerzeichen getrennt einfügen.
 * Beispiel Token: ya29.a0AfB_byBgCeXXzM5OVdMV6N0rK1SpSGURRJ2HUT3OsynET6uGbamw8sIAHwuvVAoGusYMRN30LnhiQ9J_ogl_SkzrqUUk44Y_OnwyBHvDFd4_Z7ZvlMLBbMMQ0sGz94GQ5nb4gxW7gAw8UPlEhUIk2hd4OySuVzm4CgaCgYKAdESARASFQHGX2Mixh6YUaW1yLBWowOhogRFBw0169
 * **IST_RadlVorrangNetz_MunichWays_V20.geojson** wird erzeugt, das dauert etwas
-* Ergbnis liegt in im lokalen Verzeichnis der Anwendung, siehe Terminal ausgaben
+* Ergebnis liegt in im lokalen Verzeichnis der Anwendung, siehe Terminal ausgaben
 * Beispiel: 
 `building GeoJSON for combined data ...`
 `writing output file IST_RadlVorrangNetz_MunichWays_V20.geojson ...`
 `done!`
 `PS C:\Users\Thomas\StudioProjects\masterliste>`
+
+## geoJSON Datei publizieren
+### Im Google-Drive Download-Verzeichnis ablegen
+* Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" ins Download Verzeichnis kopieren
+* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
+* Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
+
+### Datei ins ftp-Verzeichnis hochladen
+* siehe auch 5. in der alten Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWays/Carto/wiki/Datasets-Update-Anleitung)
+* Per LFTP-Client (Linux - Windows FileZilla?) am Webspace in hosteurope anmelden. 
+  * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
+  * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein)
+  * GEO-JSON-Dateien übertragen (bestehende in *_previous.geojson umbenennen).
+* Webspace: https://www.munichways.de/App/ (accessible only via API, not via browser)
+
+### Datei in Carto neu importieren
+* neues Carto ab 2024: https://pinea.app.carto.com/
+* gehe zum Menü "Data Explorer und klicke auf "Import data"
+* wähle lokale Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"
+* Destination Verzeichnis "shared". Bestehende Datei ersetzen. 
+* Danach Karte testen: https://www.munichways.de/karte-radlvorrangnetz/
