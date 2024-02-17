@@ -141,13 +141,13 @@ from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20`
       <dt>Ist Radlvorrang Netz:</dt>
       <dd>{{munichways_mw_rv_route}}</dd>
       <dt>Ist Situation:</dt>
-      <dd>{{Ist_Situation}}</dd>
+      <dd>{{munichways_current}}</dd>
       <dt>Mapillary Link:</dt>
       <dd><a target="_blank" href="{{munichways_mapillary_link}}">Mapillary Straßenansicht</a></dd>
       <dt>Beschreibung:</dt>
-      <dd>{{Beschreibung}}</dd>
+      <dd>{{munichways_description}}</dd>
       <dt>Soll Massahmen:</dt>
-      <dd>{{Soll_Massahmen}}</dd>
+      <dd>{{munichways_target}}</dd>
       <dt>Massnahmen Kategorie Link:</dt>
       <dd>{{munichways_measure_category_link}}</dd>
       <dt>Netztyp Plan:</dt>
