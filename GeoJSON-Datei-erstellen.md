@@ -41,4 +41,5 @@
 * gehe zum Menü "Data Explorer und klicke auf "Import data"
 * wähle lokale Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"
 * Destination Verzeichnis "shared". Bestehende Datei ersetzen. 
-* Danach Karte testen: https://www.munichways.de/karte-radlvorrangnetz/
+* Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/
+* oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
