@@ -13,22 +13,18 @@
 * Du benötigst ggf. Berechtigung für die MunichWays Masterliste, Frage bei uns nach.
 
 ### Mappen / verknüpfen
-#### Tools zum anschauen
 * [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
-* https://geojson.tools/ - geoJSON Datei dort hochladen
-
-#### Bedienung
-* Die Anwendung zeigt eine Carto Strecke aus der  [MunichWays Masterliste](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) im Sheet "Webapp".
   * blau: Masterliste nicht gemappt
   * rot: mögliche OSM Wege
   * grün: gemappt
-* gehe zu  [MunichWays Masterliste](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) im Sheet "Webapp" und suche die Strecke, die Du überprüfen möchtest. Suche zum Beispiel nach der MunichWays_Id
-* gebe die Zeilennummer des Eintrags unten ein
-* klicke nun die passenden OSM Wege zum mappen an und zum Schluss auf "speichern"
+
+Alle Details: [Tools zum anschauen und Bedienung](https://github.com/MunichWays/masterliste/wiki/Mappen%E2%80%90Masterliste%E2%80%90OSM)
 
 ### Ergebnisse
-Die Ergebnisse werden bei späteren Mappings in der Anwendung angezeigt und im Google Drive Ordner \MunichWays_Dateien_geteilt\RadlVorrang-Netz\Masterlistenapp als json Datei je MunichWays_Id gespeichert.
-* [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Masterlistenapp](https://drive.google.com/drive/folders/1bbPddqZ4heiq5Zpg0CAGedItJ3b_s6OW?usp=sharing)
+Die Ergebnisse werden bei späteren Mappings in der Anwendung angezeigt.
+* bereits gemappte Ergebnisse: Google Drive Ordner als json Datei je MunichWays_Id
+  * [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Masterlistenapp](https://drive.google.com/drive/folders/1bbPddqZ4heiq5Zpg0CAGedItJ3b_s6OW?usp=sharing)
+
 Diese Ergebnisse werden beim erstellen der geoJSON Datei verwendet.
 
 ## geoJSON Datei erstellen 
