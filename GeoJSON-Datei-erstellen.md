@@ -6,7 +6,7 @@
 * auf das "geojson" klicken, herunterladen und die zip entpacken. Darin findet ihr dann das 26Mb geojson
 * umbenennen in **IST_RadlVorrangNetz_MunichWays_V20.geojson**
 
-### mit lokaler Entwicklungsumgebung
+### Alternativ mit lokaler Entwicklungsumgebung
 * **IST_RadlVorrangNetz_MunichWays_V20.geojson** erzeugen
 * ggf. vorher den Cache löschen: alle Dateien im lokalen Projektordner ...\masterliste\cache 
 * Aufruf in deiner lokalen Entwicklungsumgebung: **`node create_geojson.mjs <zugangstoken>`** 
