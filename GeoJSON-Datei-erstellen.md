@@ -8,7 +8,7 @@
 
 ### Alternativ mit lokaler Entwicklungsumgebung
 * **IST_RadlVorrangNetz_MunichWays_V20.geojson** erzeugen
-* ggf. vorher den Cache löschen: alle Dateien im lokalen Projektordner ...\masterliste\cache 
+* ~~ggf. vorher den Cache löschen: alle Dateien im lokalen Projektordner ...\masterliste\cache~~ 
 * Aufruf in deiner lokalen Entwicklungsumgebung: **`node create_geojson.mjs <zugangstoken>`** 
 * Das Zugangstoken findest du in der WebApp unten in der Mitte vom Bildschirm
 * klicke auf "Zugangstoken anzeigen"
