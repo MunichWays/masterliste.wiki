@@ -89,16 +89,16 @@ properties: {
 * 7  Beschreibung  	
 * 8  Soll_Massnahmen	
 * 9  Massnahmen_Kategorie_Link
-* 10 Netztyp_Plan 	
-* 11 Netztyp_Ziel	
+* 10 Netztyp_Plan 	--> optional in Carto, nicht in MunichWays App
+* 11 Netztyp_Ziel	--> optional in Carto, nicht in MunichWays App
 * 12 Status_Umsetzung	
 * 13 Bezirk_Link	
 * 14 Neuralgischer_Punkt	
 * 15 Links
 
---> MW 15 Felder
+--> MW 13-15 Felder
 
---> 25 Felder
+--> 23-25 Felder
 
 
 
