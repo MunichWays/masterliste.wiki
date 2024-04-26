@@ -82,27 +82,25 @@ properties: {
 
 * 1  MunichWays_Id	
 * 2  MunichWays_Name	
-* 3  Strecken_Link
-* 4  Ist_Radlvorrang_Netz
-* 5  Ist_Situation	
-* 6  Mapillary_Link
-* 7  Beschreibung  	
-* 8  Soll_Massnahmen	
-* 9  Massnahmen_Kategorie_Link
-* 10 Netztyp_Plan 	--> optional in Carto, nicht in MunichWays App
-* 11 Netztyp_Ziel	--> optional in Carto, nicht in MunichWays App
-* 12 Status_Umsetzung	
-* 13 Bezirk_Link	
-* 14 Neuralgischer_Punkt	
-* 15 Links
+* 3  munichways_route_link as Strecken_Link
+* 4  munichways_mw_rv_route as Ist_Radlvorrang_Netz
+* 5  munichways_current as Ist_Situation	
+* 6  munichways_mapillary_link as Mapillary_Link
+* 7  munichways_description as Beschreibung  	
+* 8  munichways_target as Soll_Massnahmen	
+* 9  munichways_measure_category_link as Massnahmen_Kategorie_Link
+* 10 munichways_status_implementation as Status_Umsetzung	
+* 11 munichways_district_link as Bezirk_Link	
+* 12 munichways_neuralgic_point as Neuralgischer_Punkt	
+* 13 munichways_links as Links
 
---> MW 13-15 Felder
+--> MW 13 Felder
+--> OSM + MunichWays: 23 Felder
 
---> 23-25 Felder
-
-
-
-## Carto	
+## Carto
+optional Carto:
+* 14 Netztyp_Plan 	--> optional in Carto, nicht in MunichWays App
+* 15 Netztyp_Ziel	--> optional in Carto, nicht in MunichWays App	
 	  
 ```SQL
 select geom
@@ -211,7 +209,7 @@ from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20`
 </div>
 ```
 
-## App MunichWays
+## App MunichWays V07
 * 1 Name
 * 2 Mapillary Vorschaubild
 * 3 streckenLink label: "Strecke"
