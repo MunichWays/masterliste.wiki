@@ -1,7 +1,8 @@
 ## geoJSON Datei erstellen 
 ### mit Github Action
 * gehe zu https://github.com/MunichWays/masterliste/actions/workflows/node.js.yml
-* klicke auf "run workflow" - Build MunichWays geoJSON startet, läuft ca. 4 Minuten
+* einmal im Monat, z.B. am ersten Sonntag vorher den Cache löschen.
+* klicke auf "run workflow" - Build MunichWays geoJSON startet, läuft ca. 4-7 Minuten (mit Cache löschen ca. 10 Min.)
 * das zuletzt erzeugte geoJSON findet ihr als "Artifact" an der Action selbst
 * auf das "geojson" klicken, herunterladen und die zip entpacken. Darin findet ihr dann das 26Mb geojson
 * umbenennen in **IST_RadlVorrangNetz_MunichWays_V20.geojson**
