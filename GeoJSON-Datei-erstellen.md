@@ -1,7 +1,7 @@
 ## geoJSON Datei erstellen 
 ### mit Github Action
 * gehe zu https://github.com/MunichWays/masterliste/actions/workflows/node.js.yml
-* einmal im Monat, z.B. am ersten Sonntag vorher den Cache löschen.
+* einmal im Monat, z.B. am ersten Sonntag vorher den Cache löschen. Menü rechts "Caches" und dann rechts in der Zeile das Papierkorb-Symbol,
 * klicke auf "run workflow" - Build MunichWays geoJSON startet, läuft ca. 4-7 Minuten (mit Cache löschen ca. 10 Min.)
 * das zuletzt erzeugte geoJSON findet ihr als "Artifact" an der Action selbst
 * auf das "geojson" klicken, herunterladen und die zip entpacken. Darin findet ihr dann das 26Mb geojson
