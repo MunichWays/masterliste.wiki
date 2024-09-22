@@ -25,7 +25,7 @@
 
 ## geoJSON Datei publizieren
 ### Im Google-Drive Download-Verzeichnis ablegen
-* Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" ins Download Verzeichnis kopieren (bestehende in *_YYYYMMDD.geojson umbenennen)
+* Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" ins Download Verzeichnis kopieren (bestehende in *_YYYY-MM-DD.geojson umbenennen)
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
 * Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
 
