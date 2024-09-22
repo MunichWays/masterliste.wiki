@@ -34,7 +34,7 @@
 * Per LFTP-Client (Linux - Windows FileZilla?) am Webspace in hosteurope anmelden. 
   * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
   * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein)
-  * GEO-JSON-Dateien übertragen (bestehende in *_previous.geojson umbenennen).
+  * GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen).
 * Webspace: https://www.munichways.de/App/ (accessible only via API, not via browser)
 
 ### Datei in Carto neu importieren
