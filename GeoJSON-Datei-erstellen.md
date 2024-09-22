@@ -13,7 +13,7 @@
 * Aufruf in deiner lokalen Entwicklungsumgebung: **`node create_geojson.mjs <zugangstoken>`** 
 * Das Zugangstoken findest du in der WebApp unten in der Mitte vom Bildschirm
 * klicke auf "Zugangstoken anzeigen"
-* kopieren und nach `node create_geojson.mjs` mit einem Leerzeichen getrennt einfügen.
+* kopieren und nach `node create_geojson.mjs` mit einem Leerzeichen getrennt einfügen
 * Beispiel Token: ya29.a0AfB_byBgCeXXzM5OVdMV6N0rK1SpSGURRJ2HUT3OsynET6uGbamw8sIAHwuvVAoGusYMRN30LnhiQ9J_ogl_SkzrqUUk44Y_OnwyBHvDFd4_Z7ZvlMLBbMMQ0sGz94GQ5nb4gxW7gAw8UPlEhUIk2hd4OySuVzm4CgaCgYKAdESARASFQHGX2Mixh6YUaW1yLBWowOhogRFBw0169
 * **IST_RadlVorrangNetz_MunichWays_V20.geojson** wird erzeugt, das dauert etwas
 * Ergebnis liegt in im lokalen Verzeichnis der Anwendung, siehe Terminal ausgaben
@@ -25,23 +25,23 @@
 
 ## geoJSON Datei publizieren
 ### Im Google-Drive Download-Verzeichnis ablegen
-* Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" ins Download Verzeichnis kopieren
+* Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" ins Download Verzeichnis kopieren (bestehende in *_YYYYMMDD.geojson umbenennen)
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
 * Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
 
 ### Datei ins ftp-Verzeichnis hochladen
 * siehe auch 5. in der alten Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWays/Carto/wiki/Datasets-Update-Anleitung)
-* Per LFTP-Client (Linux - Windows FileZilla?) am Webspace in hosteurope anmelden. 
+* Per LFTP-Client (Linux - Windows FileZilla?) am Webspace in hosteurope anmelden
   * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
   * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein)
-  * GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen).
+  * GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen)
 * Webspace: https://www.munichways.de/App/ (accessible only via API, not via browser)
 
 ### Datei in Carto neu importieren
 * neues Carto ab 2024: https://pinea.app.carto.com/
 * gehe zum Menü "Data Explorer und klicke auf "Import data"
 * wähle lokale Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"
-* Destination Verzeichnis "CARTO Data Warehouse -> Organization data -> shared". Bestehende Datei ersetzen. 
+* Destination Verzeichnis "CARTO Data Warehouse -> Organization data -> shared". Bestehende Datei ersetzen
 * Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/
 * oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
 
