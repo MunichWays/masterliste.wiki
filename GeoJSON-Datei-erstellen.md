@@ -4,7 +4,7 @@
 * einmal im Monat, z.B. am ersten Sonntag vorher den Cache löschen. Menü rechts "Caches" und dann rechts in der Zeile das Papierkorb-Symbol,
 * klicke auf "run workflow" - Build MunichWays geoJSON startet, läuft ca. 4-7 Minuten (mit Cache löschen ca. 10 Min.)
 * das zuletzt erzeugte geoJSON findet ihr als "Artifact" an der Action selbst
-* auf das "geojson" klicken, herunterladen und die zip entpacken. Darin findet ihr dann das 26Mb geojson
+* auf das "geojson" klicken, herunterladen und die zip entpacken. Darin findet ihr dann die 26Mb große Datei **IST_RadlVorrangNetz_MunichWays_V20.geojson**
 * umbenennen in **IST_RadlVorrangNetz_MunichWays_V20.geojson**
 
 ### Alternativ mit lokaler Entwicklungsumgebung
