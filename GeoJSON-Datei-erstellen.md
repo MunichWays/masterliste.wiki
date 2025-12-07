@@ -31,7 +31,7 @@
 
 ### Datei ins ftp-Verzeichnis hochladen
 * siehe auch 5. in der alten Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWays/Carto/wiki/Datasets-Update-Anleitung)
-* Per LFTP-Client (Linux - Windows FileZilla?) am Webspace in hosteurope anmelden
+* Per FTP-Client (Linux - Windows FileZilla?) ~~am Webspace in hosteurope~~ an Server 92.205.96.52 anmelden
   * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
   * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein)
   * GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen)
