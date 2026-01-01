@@ -40,7 +40,7 @@ Liest die oben aktualisierte V20er Datei vom Webspace und erstellt daraus die V0
 Neu ab 2026 per github workflow aus der V20er Datei erstellen ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 * Repo öffnen > Tab Actions > Workflow Build "RadlVorrangNetz App GeoJSON": https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
 * Run workflow
-* Danach im Run unter Artifacts: **radlvorrangnetz_app_V07** herunterladen als **radlvorrangnetz_app_V07_YYYY-MM-DD**
+* Danach im Run unter Artifacts: **radlvorrangnetz_app_V07** als **radlvorrangnetz_app_V07_YYYY-MM-DD** herunterladen 
 * im FTP Verzeichnis **/munways/2/App** die Datei **radlvorrangnetz_app_V07_YYYY-MM-DD** hochladen
 * wird später manuell durch umbenennen für die App aktiviert und getestet. Wichtig: nie ohne App Test scharf scharf schalten 
 
