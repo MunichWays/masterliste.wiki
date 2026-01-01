@@ -36,8 +36,8 @@
 * Webspace: https://www.munichways.de/App/
 
 ## V07 geoJSON App Datei erstellen
-Liest die oben aktualisierte V20er Datei und erstellt daraus die V07 App Datei.
-Neu ab 2026 ohne Carto alt postgreSQL DB die App Datei per github workflow aus der V20er Datei erstellen.
+Liest die oben aktualisierte V20er Datei vom Webspace und erstellt daraus die V07 App Datei.
+Neu ab 2026 per github workflow aus der V20er Datei erstellen ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 * Repo öffnen > Tab Actions > Workflow Build "RadlVorrangNetz App GeoJSON": https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
 * Run workflow
 * Danach im Run unter Artifacts: **radlvorrangnetz_app_V07** herunterladen als **radlvorrangnetz_app_V07_YYYY-MM-DD**
