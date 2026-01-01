@@ -42,7 +42,7 @@ Neu ab 2026 per github workflow aus der V20er Datei erstellen ([ohne postgreSQL 
 * Run workflow
 * Danach im Run unter Artifacts: **radlvorrangnetz_app_V07** als **radlvorrangnetz_app_V07_YYYY-MM-DD** herunterladen 
 * im FTP Verzeichnis **/munways/2/App** die Datei **radlvorrangnetz_app_V07_YYYY-MM-DD** hochladen
-* wird später manuell durch umbenennen für die App aktiviert und getestet. Wichtig: nie ohne App Test scharf scharf schalten 
+* wird später manuell durch umbenennen für die App aktiviert und getestet. Wichtig: nie ohne App Test scharf schalten 
 
 ### Datei in Carto neu importieren
 * neues Carto ab 2024: https://pinea.app.carto.com/
