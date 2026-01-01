@@ -1,15 +1,13 @@
-## geoJSON Datei erstellen 
+## V20 geoJSON Datei erstellen 
 ### mit Github Action
 * gehe zu https://github.com/MunichWays/masterliste/actions/workflows/node.js.yml
 * einmal im Monat, z.B. am ersten Sonntag vorher den Cache löschen. Menü rechts "Caches" und dann rechts in der Zeile das Papierkorb-Symbol,
 * klicke auf "run workflow" - Build MunichWays geoJSON startet, läuft ca. 4-7 Minuten (mit Cache löschen ca. 10 Min.)
 * das zuletzt erzeugte geoJSON findet ihr als "Artifact" an der Action selbst
 * auf das "geojson" klicken, herunterladen und die zip entpacken. Darin findet ihr dann die ca. 40Mb große Datei **IST_RadlVorrangNetz_MunichWays_V20.geojson**
-* ~~umbenennen in **IST_RadlVorrangNetz_MunichWays_V20.geojson**~~
 
 ### Alternativ mit lokaler Entwicklungsumgebung
 * **IST_RadlVorrangNetz_MunichWays_V20.geojson** erzeugen
-* ~~ggf. vorher den Cache löschen: alle Dateien im lokalen Projektordner ...\masterliste\cache~~ 
 * Aufruf in deiner lokalen Entwicklungsumgebung: **`node create_geojson.mjs <zugangstoken>`** 
 * Das Zugangstoken findest du in der WebApp unten in der Mitte vom Bildschirm
 * klicke auf "Zugangstoken anzeigen"
@@ -35,7 +33,16 @@
   * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
   * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein)
   * GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen)
-* Webspace: https://www.munichways.de/App/ (accessible only via API, not via browser)
+* Webspace: https://www.munichways.de/App/
+
+## V07 geoJSON App Datei erstellen
+Liest die oben aktualisierte V20er Datei und erstellt daraus die V07 App Datei.
+Neu ab 2026 ohne Carto alt postgreSQL DB die App Datei per github workflow aus der V20er Datei erstellen.
+* Repo öffnen > Tab Actions > Workflow Build "RadlVorrangNetz App GeoJSON": https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
+* Run workflow
+* Danach im Run unter Artifacts: **radlvorrangnetz_app_V07** herunterladen als **radlvorrangnetz_app_V07_YYYY-MM-DD**
+* im FTP Verzeichnis **/munways/2/App** die Datei **radlvorrangnetz_app_V07_YYYY-MM-DD** hochladen
+* wird später manuell durch umbenennen für die App aktiviert und getestet. Wichtig: nie ohne App Test scharf scharf schalten 
 
 ### Datei in Carto neu importieren
 * neues Carto ab 2024: https://pinea.app.carto.com/
