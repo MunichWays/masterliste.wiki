@@ -26,7 +26,7 @@
 * munichways_neuralgic_point
 * munichways_links
 * munichways_mw_rv_route
-* color
+* color (immer gefüllt)
 
 ## Code app masterliste
 
