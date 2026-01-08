@@ -1,8 +1,13 @@
 ## Manuell 
-### Als CSV Datei speichern
+### GoogleDrive Masterliste als CSV Datei speichern
 * gehe zu Masterliste Blatt "RadlVorrangNetz_MunichWays": https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing
 * Menü "Datei" > "Herunterladen" > "Kommagetrennte Werte (CSV)"
 * lokal speichern
+
+### mit uMap
+* öffne eine Karte zum Beispiel https://umap.openstreetmap.de/de/map/radlvorrang-netz_112134 
+* linkes Menü Ebenen-Symbol ("Browser öffnen")
++ herunterladen als csv (kommagetrennte Werte)
 
 ### mit QGIS CSV in geoJSON umwandeln
 * Öffne QGIS: https://github.com/MunichWays/QGIS/wiki/getting-started
