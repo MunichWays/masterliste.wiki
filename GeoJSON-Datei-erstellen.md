@@ -1,6 +1,6 @@
-## Basis V20 geoJSON Datei erstellen 
+## Basis V20 geoJSON Datei erstellen und publizieren
 **IST_RadlVorrangNetz_MunichWays_V20.geojson** erzeugen
-### mit Github Action
+### Github Action
 * gehe zu https://github.com/MunichWays/masterliste/actions/workflows/node.js.yml
 * einmal im Monat, z.B. am ersten Sonntag vorher den Cache löschen. Menü rechts "Caches" und dann rechts in der Zeile das Papierkorb-Symbol,
 * klicke auf "run workflow" - Build MunichWays geoJSON startet, läuft ca. 4-7 Minuten (mit Cache löschen ca. 10 Min.)
@@ -18,14 +18,21 @@
 `done!`
 `PS C:\Users\Thomas\StudioProjects\masterliste>`
 
-## geojson Dateien erstellen
+### V20er Basis geoJSON ins ftp-Verzeichnis hochladen
+* Per FTP-Client (Linux - Windows FileZilla?) ~~am Webspace in hosteurope~~ an Server 92.205.96.52 anmelden
+* FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
+* Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein). GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen)
+* Webspace: https://www.munichways.de/App/
+* siehe auch 5. in der alten Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWays/Carto/wiki/Datasets-Update-Anleitung)
+
+## Weitere geojson Dateien erstellen
 Liest die oben aktualisierte V20er Datei vom Webspace und erstellt daraus verschiedene geojson Dateien für verschiedene Anwendungsfälle.
 Neu ab 2026 per github workflow aus der V20er Datei erstellen ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 * Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow Build **"RadlVorrangNetz App GeoJSON"**: https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
 * Run workflow
-* Danach im Run unter Artifacts die ZIP Datei **geojson_exports** herunterladen 
+* Danach im Run unter Artifacts die ZIP Datei **geojson_exports** herunterladen und entpacken 
 
-### geoJSON Dateien ins ftp-Verzeichnis hochladen
+### Weitere geoJSON Dateien ins ftp-Verzeichnis hochladen
 * Per FTP-Client (Linux - Windows FileZilla?) ~~am Webspace in hosteurope~~ an Server 92.205.96.52 anmelden
 * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
   * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein). GEO-JSON-Dateien übertragen (bestehende in *_YYYYMMDD.geojson umbenennen)
@@ -34,21 +41,21 @@ Neu ab 2026 per github workflow aus der V20er Datei erstellen ([ohne postgreSQL 
 * Webspace: https://www.munichways.de/App/
 * siehe auch 5. in der alten Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWays/Carto/wiki/Datasets-Update-Anleitung)
 
-## geoJSON Dateien in Google-Drive publizieren
+## Alle geoJSON Dateien in Google-Drive publizieren
 ### Im Google-Drive Download-Verzeichnis ablegen
 * "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"  (bestehende überschreiben oder in *_YYYY-MM-DD.geojson umbenennen)
 * Alle Datein aus der ZIP-Datei **geojson_exports** entpacken und ins Download Verzeichnis kopieren  (bestehende überschreiben oder in *_YYYY-MM-DD.geojson umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson,, ZIEL_RadlVorrangNetz.geojson, ...
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
 * Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
 
-## Datei in Carto neu importieren
+### Radlnavi OSM aktualisieren
+Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
+* siehe https://github.com/MunichWays/radlnavi/wiki
+
+## Datei in Carto neu importieren (ab 2026 optional monatlich)
 * neues Carto ab 2024: https://pinea.app.carto.com/
 * gehe zum Menü "Data Explorer und klicke auf "Import data"
 * wähle lokale Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"
 * Destination Verzeichnis "CARTO Data Warehouse -> Organization data -> shared". Bestehende Datei ersetzen
 * Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/
 * oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
-
-### Radlnavi OSM aktualisieren
-Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
-* siehe https://github.com/MunichWays/radlnavi/wiki
