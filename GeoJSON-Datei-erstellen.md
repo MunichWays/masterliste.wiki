@@ -48,9 +48,12 @@ Neu ab 2026 per github workflow aus der V20er Datei erstellen ([ohne postgreSQL 
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
 * Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
 
-### Radlnavi OSM aktualisieren
+## Radlnavi OSM aktualisieren
 Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
 * siehe https://github.com/MunichWays/radlnavi/wiki
+
+## uMaps Karten aktualisieren (optional)
+https://github.com/MunichWays/masterliste/wiki/uMap-Karten-aktualisieren
 
 ## Datei in Carto neu importieren (ab 2026 optional monatlich)
 * neues Carto ab 2024: https://pinea.app.carto.com/
