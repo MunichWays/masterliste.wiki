@@ -1,4 +1,4 @@
-## Basis: V20 geoJSON Datei erstellen und publizieren
+## **Jeden Sonntag** Basis - V20 geoJSON Datei erstellen und publizieren
 **IST_RadlVorrangNetz_MunichWays_V20.geojson** erzeugen
 ### Github Action
 * gehe zu https://github.com/MunichWays/masterliste/actions/workflows/node.js.yml
@@ -22,16 +22,17 @@
 ### IST_RadlVorrangNetz_MunichWays_V20.geojson ins ftp-Verzeichnis hochladen
 * per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
   * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
-  * bestehende IST_RadlVorrangNetz_MunichWays_V20 Datei in ***_YYYY-MM-DD.geojson** (ist YYYY-MMM-DDD das Datum der Erstellung) umbenennen
-  * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" prüfen (sollte ähnlich groß sein!) und hochladen
+  * die bestehende IST_RadlVorrangNetz_MunichWays_V20 in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MMM-DD ist das Datum der Erstellung!**
+  * die neu erstellte Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" prüfen (sollte ähnlich groß sein!) und hochladen
 * Webspace (?): https://www.munichways.de/App/
 * ~~alt siehe Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWa(?)ys/Carto/wiki/Datasets-Update-Anleitung)~~
 
 ### IST_RadlVorrangNetz_MunichWays_V20.geojson ins Google-Drive Download-Verzeichnis hochladen
-* die bestehende "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen
-* die neue "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
+* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing -> Anmeldund notwendig!)
+  * die **bestehende** "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen
+  * die **neue erstellte* "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
 
-## Jeden ersten Sonntag im Monat: weitere geojson Dateien erstellen und publizieren
+## **Jeden ersten Sonntag im Monat** Aufbauend - weitere geojson Dateien erstellen und publizieren
 Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
  - Neu: ab 2026 jeden ersten Sonntag im Monat(?) wird per github workflow aus der "V20 geoJSON Datei" (source pfad?) folgende Dateien erstellt
    * **radlvorrangnetz_app_V07.geojson**
@@ -50,28 +51,25 @@ Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt darau
     * die zuletzt erzeugte geojson_exports.zip befindet sich unten in der Action selbst. 
     * in der geojson_exports.zip befinden sich die fünf *.geojson Dateien
 
-### Alle geoJSON erzeugten Dateien in Google-Drive publizieren
-* die bestehende "**radlvorrangnetz_app_V07.geojson**" Datei im Download-Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen
-* die neue "**radlvorrangnetz_app_V07.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen
-* Alle restlichen Dateien aus der**geojson_exports.zip** Datei entpackt und ins "Google Download" Verzeichnis kopieren (bestehende überschreiben oder in *_YYYY-MM-DD.geojson umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson,, ZIEL_RadlVorrangNetz.geojson, ...
-* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing)
+### Alle weiteren erzeugten geojson Dateien ins Google-Drive Download-Verzeichnis hochladen
+* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing -> Anmeldund notwendig!)
+  * die **bestehende** "**radlvorrangnetz_app_V07.geojson**" Datei im Google-Drive Download-Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen
+  * die **neu erstellte** "**radlvorrangnetz_app_V07.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen
+  * alle restlichen **.geojson Dateien** aus der**geojson_exports.zip** ins "Google Download" Verzeichnis kopieren (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen)
 * Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
 
-### Die weiteren geoJSON Dateien ins ftp-Verzeichnis hochladen
+### Die weiteren erzeugten geojson Dateien ins ftp-Verzeichnis hochladen
 * Per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
 * FTP Webspace Verzeichnis auswählen: **/munways/2/App**
-  * **neu erstellte** radlvorrangnetz_app_V07.geojson Datei in ***_YYYY-MM-DD.geojson** (ist YYYY-MMM-DDD das Datum der Erstellung) umbenennen
-  * Datei "**radlvorrangnetz_app_V07_YYYY-MM-DD.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein) und hochladen
+  * die **neu erstellte** radlvorrangnetz_app_V07.geojson Datei in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MMM-DD ist das Datum der Erstellung!**
+  * die Datei "**radlvorrangnetz_app_V07_YYYY-MM-DD.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein) und hochladen
  sie wird später manuell durch umbenennen für die App aktiviert und getestet. **Wichtig: nie ohne App Test scharf schalten!**
-  * Alle weiteren Datein aus der ZIP-Datei **geojson_exports** entpacken und ins Download (?) Verzeichnis hochladen (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson, ZIEL_RadlVorrangNetz.geojson
+  * alle weiteren Dateien aus **geojson_exports.zip** entpacken und ins Download (?) Verzeichnis hochladen (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson, ZIEL_RadlVorrangNetz.geojson
 * Webspace (?): https://www.munichways.de/App/
 
 ## Radlnavi OSM aktualisieren
 Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
 * siehe https://github.com/MunichWays/radlnavi/wiki
-
-## uMaps Karten aktualisieren (optional)
-https://github.com/MunichWays/masterliste/wiki/uMap-Karten-aktualisieren
 
 ## Datei in Carto neu importieren (ab 2026 optional monatlich)
 * neues Carto ab 2024: https://pinea.app.carto.com/
@@ -80,3 +78,6 @@ https://github.com/MunichWays/masterliste/wiki/uMap-Karten-aktualisieren
 * Destination Verzeichnis "CARTO Data Warehouse -> Organization data -> shared". Bestehende Datei ersetzen
 * Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/
 * oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
+
+## uMaps Karten aktualisieren (optional)
+https://github.com/MunichWays/masterliste/wiki/uMap-Karten-aktualisieren
