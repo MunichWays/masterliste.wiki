@@ -34,14 +34,17 @@
 ## Jeden ersten Sonntag im Monat: weitere geojson Dateien erstellen und publizieren
 Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
  - Neu: ab 2026 jeden ersten Sonntag im Monat(?) wird per github workflow aus der "V20 geoJSON Datei" (source pfad?) die Dateien
- * **radlvorrangnetz_app_V07.geojson**
- * **ALL_RadlVorrangNetz_Ist.geojson**
- * **NUR_RadlVorrangNetz_Ist.geojson**
- * **Status_Umsetzung_Radentscheid.geojson**
- * **ZIEL_RadlVorrangNetz.geojson**
+   * **radlvorrangnetz_app_V07.geojson**
+   * **ALL_RadlVorrangNetz_Ist.geojson**
+   * **NUR_RadlVorrangNetz_Ist.geojson**
+   * **Status_Umsetzung_Radentscheid.geojson**
+   * **ZIEL_RadlVorrangNetz.geojson**
  erstellt ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
-* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**(?): https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
-  * "Run workflow" rechts oben
+~~* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**(?): https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml~~
+
+### Github Action
+* gehe zu https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
+  * "Run workflow" rechts oben (läuft ca. 4-7 Minuten)
   * Danach im abgeschlossenen workflow unter Artifacts die ZIP Datei **geojson_exports** herunterladen und entpacken 
     * die zuletzt erzeugte geojson_exports.zip befindet sich unten in der Action selbst. 
     * in der geojson_exports.zip befinden sich die fünf *.geojson Dateien
