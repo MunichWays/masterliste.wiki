@@ -23,14 +23,14 @@
 * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
 * Alte V20 Datei umbenennen. Format -> IST_RadlVorrangNetz_MunichWays_V20_**YYYYMMDD**.geojson
 * Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein) und hochladen.
-* Webspace: https://www.munichways.de/App/(?)
+* Webspace: https://www.munichways.de/App/ (?)
 * ~~alt siehe Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"](https://github.com/MunichWa(?)ys/Carto/wiki/Datasets-Update-Anleitung)~~
 
 ## Weitere geojson Dateien erstellen
 Liest die oben aktualisierte IST_RadlVorrangNetz_MunichWays_V20.geojson vom Webspace und erstellt daraus verschiedene geojson Dateien für verschiedene Anwendungsfälle (alt?).
  - 
-Neu ab 2026 per github workflow aus IST_RadlVorrangNetz_MunichWays_V20.geojson (source?) radlvorrangnetz_app_V07.geojson, ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson, ZIEL_RadlVorrangNetz.geojson erstellen ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
-* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow Build **"RadlVorrangNetz App GeoJSON"**: https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
+Neu ab 2026 jeden ersten Sonntag im Monat(?) per github workflow aus IST_RadlVorrangNetz_MunichWays_V20.geojson (source?) die Dateien **radlvorrangnetz_app_V07.geojson**, **ALL_RadlVorrangNetz_Ist.geojson**, **NUR_RadlVorrangNetz_Ist.geojson**, **Status_Umsetzung_Radentscheid.geojson** und **ZIEL_RadlVorrangNetz.geojson** erstellen ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
+* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**: https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml
 * Run workflow
 * Danach im Run unter Artifacts die ZIP Datei **geojson_exports** herunterladen und entpacken 
 
