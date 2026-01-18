@@ -39,7 +39,7 @@ Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt darau
    * **NUR_RadlVorrangNetz_Ist.geojson**
    * **Status_Umsetzung_Radentscheid.geojson**
    * **ZIEL_RadlVorrangNetz.geojson**
- erstellt ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
+erstellt ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 ~~* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**(?): https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml~~
 
 ### Github Action
