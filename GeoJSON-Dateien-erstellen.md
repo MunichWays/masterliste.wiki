@@ -33,13 +33,14 @@
 
 ## Jeden ersten Sonntag im Monat: weitere geojson Dateien erstellen und publizieren
 Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
- - Neu: ab 2026 jeden ersten Sonntag im Monat(?) wird per github workflow aus der "V20 geoJSON Datei" (source pfad?) die Dateien
+ - Neu: ab 2026 jeden ersten Sonntag im Monat(?) wird per github workflow aus der "V20 geoJSON Datei" (source pfad?) folgende Dateien erstellt
    * **radlvorrangnetz_app_V07.geojson**
    * **ALL_RadlVorrangNetz_Ist.geojson**
    * **NUR_RadlVorrangNetz_Ist.geojson**
    * **Status_Umsetzung_Radentscheid.geojson**
    * **ZIEL_RadlVorrangNetz.geojson**
-erstellt ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
+
+([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 ~~* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**(?): https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml~~
 
 ### Github Action
