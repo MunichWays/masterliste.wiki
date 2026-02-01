@@ -22,14 +22,14 @@
 ### IST_RadlVorrangNetz_MunichWays_V20.geojson ins ftp-Verzeichnis hochladen
 * per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
   * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
-  * die bestehende IST_RadlVorrangNetz_MunichWays_V20 in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MMM-DD ist das Datum der Erstellung!**
+  * die bestehende IST_RadlVorrangNetz_MunichWays_V20 in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die neu erstellte Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" prüfen (sollte ähnlich groß sein!) und hochladen
 * Webspace (?): https://www.munichways.de/App/
 * ~~alt siehe Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"] (https://github.com/MunichWa(?)ys/Carto/wiki/Datasets-Update-Anleitung)~~
 
 ### IST_RadlVorrangNetz_MunichWays_V20.geojson ins Google-Drive Download-Verzeichnis hochladen
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download] (https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing -> Anmeldund notwendig!)
-  * die **bestehende** "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MMM-DD ist das Datum der Erstellung!**
+  * die **bestehende** "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die **neue erstellte* "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
 
 ## **Jeden ersten Sonntag im Monat** Aufbauend - weitere geojson Dateien erstellen und publizieren
