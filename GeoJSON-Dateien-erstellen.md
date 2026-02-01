@@ -61,7 +61,7 @@ Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt darau
 ### Die weiteren erzeugten geojson Dateien ins ftp-Verzeichnis hochladen
 * Per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
 * FTP Webspace Verzeichnis auswählen: **/munways/2/App**
-  * die **neu erstellte** radlvorrangnetz_app_V07.geojson Datei in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MMM-DD ist das Datum der Erstellung!**
+  * die **neu erstellte** radlvorrangnetz_app_V07.geojson Datei in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die Datei "**radlvorrangnetz_app_V07_YYYY-MM-DD.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein) und hochladen
  sie wird später manuell durch umbenennen für die App aktiviert und getestet. **Wichtig: nie ohne App Test scharf schalten!**
   * alle weiteren Dateien aus **geojson_exports.zip** entpacken und ins Download (?) Verzeichnis hochladen (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson, ZIEL_RadlVorrangNetz.geojson
