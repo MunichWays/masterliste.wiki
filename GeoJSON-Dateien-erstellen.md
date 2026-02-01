@@ -55,7 +55,7 @@ Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt darau
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download] (https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing -> Anmeldund notwendig!)
   * die **bestehende** "**radlvorrangnetz_app_V07.geojson**" Datei im Google-Drive Download-Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die **neu erstellte** "**radlvorrangnetz_app_V07.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen
-  * alle restlichen **.geojson Dateien** aus der**geojson_exports.zip** ins "Google Download" Verzeichnis kopieren (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen)
+  * alle restlichen **.geojson Dateien** aus der **geojson_exports.zip** ins "Google Download" Verzeichnis kopieren (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen)
 * Die Datei ist frei zugänglich und kann von allen Interessierten für andere Anwendungen genutzt werden
 
 ### Die weiteren erzeugten geojson Dateien ins ftp-Verzeichnis hochladen
