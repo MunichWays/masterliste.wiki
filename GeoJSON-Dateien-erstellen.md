@@ -33,7 +33,7 @@
   * die **neue erstellte* "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
 
 ### Github Action / workflow radlvorrangnetz-export
-Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 geoJSON Datei" vom Webspace: https://www.munichways.de/App/ und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
+Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 geoJSON Datei" vom Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
 * läuft automatisch jeden Sonntag um 17:00 Uhr UTC ` - cron: "0 17 * * 0"       # wöchentlich jeden Sonntag um 17:00 UTC (18 MEZ / 19 MESZ)`
 [export.yml](https://github.com/MunichWays/radlvorrangnetz-export/blob/main/.github/workflows/export.yml)
 * manuell erstellen: gehe zu https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml (workflow "Build RadlVorrangNetz App GeoJSON")
@@ -62,12 +62,12 @@ Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 g
 
 ### Die weiteren erzeugten geojson Dateien ins ftp-Verzeichnis hochladen
 * Per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
-* FTP Webspace Verzeichnis auswählen: **/munways/2/App**
+* FTP Verzeichnis auswählen: **/munways/2/App** (= Webspace https://www.munichways.de/App)
   * die **neu erstellte** radlvorrangnetz_app_V07.geojson Datei in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die Datei "**radlvorrangnetz_app_V07_YYYY-MM-DD.geojson**" auswählen (Dateigröße prüfen, sollte ähnlich groß sein) und hochladen
  sie wird später manuell durch umbenennen für die App aktiviert und getestet. **Wichtig: nie ohne App Test scharf schalten!**
   * alle weiteren Dateien aus **geojson_exports.zip** entpacken und ins Download (?) Verzeichnis hochladen (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson, ZIEL_RadlVorrangNetz.geojson
-* Webspace (?): https://www.munichways.de/App/
+* Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App)
 
 ## Radlnavi OSM aktualisieren
 Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
