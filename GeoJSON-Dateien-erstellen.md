@@ -21,14 +21,14 @@
 
 ### IST_RadlVorrangNetz_MunichWays_V20.geojson ins ftp-Verzeichnis hochladen
 * per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
-  * FTP Webspace Verzeichnis auswählen:  **/munways/2/App**
+  * FTP Verzeichnis auswählen: **/munways/2/App** (= Webspace https://www.munichways.de/App)
   * die bestehende IST_RadlVorrangNetz_MunichWays_V20 in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die neu erstellte Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" prüfen (sollte ähnlich groß sein!) und hochladen
-* Webspace (?): https://www.munichways.de/App/
+* Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App)
 * ~~alt siehe Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"] (https://github.com/MunichWa(?)ys/Carto/wiki/Datasets-Update-Anleitung)~~
 
 ### IST_RadlVorrangNetz_MunichWays_V20.geojson ins Google-Drive Download-Verzeichnis hochladen
-* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download] (https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing -> Anmeldund notwendig!)
+* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing) -> Anmeldund notwendig!
   * die **bestehende** "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die **neue erstellte* "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
 
@@ -52,7 +52,7 @@ Liest die oben erstellte "V20 geoJSON Datei" vom Webspace (?) und erstellt darau
     * in der geojson_exports.zip befinden sich die fünf *.geojson Dateien
 
 ### Alle weiteren erzeugten geojson Dateien ins Google-Drive Download-Verzeichnis hochladen
-* Google Drive: [text](url) [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing) -> Anmeldund notwendig!
+* Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing) -> Anmeldund notwendig!
   * die **bestehende** "**radlvorrangnetz_app_V07.geojson**" Datei im Google-Drive Download-Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die **neu erstellte** "**radlvorrangnetz_app_V07.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen
   * alle restlichen **.geojson Dateien** aus der **geojson_exports.zip** ins "Google Download" Verzeichnis kopieren (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen)
