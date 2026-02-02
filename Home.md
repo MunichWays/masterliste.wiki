@@ -27,8 +27,8 @@ Die Ergebnisse werden bei späteren Mappings in der Anwendung angezeigt.
 
 Diese Ergebnisse werden beim erstellen der geoJSON Datei verwendet.
 
-## geoJSON Datei erstellen 
-* siehe https://github.com/MunichWays/masterliste/wiki/GeoJSON-Datei-erstellen
+## geoJSON Dateien erstellen 
+* siehe https://github.com/MunichWays/masterliste/wiki/GeoJSON-Dateien-erstellen
 
 
 ## Overview Dataflow
