@@ -1,6 +1,6 @@
 ## **Jeden Sonntag** Basis - V20 geoJSON Datei erstellen und publizieren
 **IST_RadlVorrangNetz_MunichWays_V20.geojson** erzeugen
-### Github Action
+### Github Action / workflow masterliste 
 * gehe zu https://github.com/MunichWays/masterliste/actions/workflows/node.js.yml
   * einmal im Monat (z.B. am ersten Sonntag) den Cache löschen. Im Menü links "Caches" und dann rechts in der Zeile das Papierkorb-Symbol,
   * "Run workflow" rechts oben (läuft ca. 4-7 Minuten, nach Cache löschen ca. 10 Min.)
@@ -32,7 +32,7 @@
   * die **bestehende** "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
   * die **neue erstellte* "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
 
-### Github Action radlvorrangnetz-export
+### Github Action / workflow radlvorrangnetz-export
 Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 geoJSON Datei" vom Webspace: https://www.munichways.de/App/ und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
 * läuft automatisch jeden Sonntag um 17:00 Uhr UTC ` - cron: "0 17 * * 0"       # wöchentlich jeden Sonntag um 17:00 UTC (18 MEZ / 19 MESZ)`
 [export.yml](https://github.com/MunichWays/radlvorrangnetz-export/blob/main/.github/workflows/export.yml)
