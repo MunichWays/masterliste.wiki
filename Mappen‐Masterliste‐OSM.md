@@ -7,7 +7,7 @@ Die Anwendung zeigt eine Carto Strecke aus der  [MunichWays Masterliste](https:/
 Installation und starten: siehe [masterliste/wiki Home](https://github.com/MunichWays/masterliste/wiki)
 
 Quellen der Anwendung:
-* [MunichWays Masterliste](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) im Sheet "Webapp"
+* [MunichWays Masterliste](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) im Sheet "Webapp", siehe auch [Wiki Feldbeschreibung#masterlisten-app](https://github.com/MunichWays/masterliste/wiki/Feldbeschreibung#masterlisten-app)
 * OSM
 
 ## Tools zum anschauen
