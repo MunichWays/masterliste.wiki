@@ -26,7 +26,9 @@
 * munichways_neuralgic_point
 * munichways_links
 * munichways_mw_rv_route
-* color (immer gefüllt)
+* color (immer gefüllt aus osm_class:bicycle oder munichways_color)
+
+--> 10 OSM + 17 munichways + color = 28 Felder
 
 ## Code app masterliste
 
@@ -67,8 +69,10 @@ properties: {
 
 # Reihenfolge und Namen der Felder für Anwendungen
 ## RadlVorrang-Netz Standard
+* color oder mappen in Happy_Bike_Level
+
 * 1 osm_id
-* 2 osm_class_bicycle as 'class_bicycle' (Happy Bike Level) - als case Übersetzung siehe unten, Beispiel "2 = gemütlich = grün"
+* 2 osm_class_bicycle
 * 3 osm_name
 * 4 osm_smoothness as 'osm_smoothness (Ebenheit)'	
 * 5 osm_surface as 'osm_surface (Oberfläche)'
@@ -77,8 +81,6 @@ properties: {
 * 8 osm_lit as 'osm_lit (beleuchtet)'	
 * 9 osm_width	as 'osm_width (Breite)'
 * 10 osm_access as 'osm_access (Zugang)'
-
---> osm 10 Felder
 
 * 1  MunichWays_Id	
 * 2  MunichWays_Name	
@@ -89,13 +91,14 @@ properties: {
 * 7  munichways_description as Beschreibung  	
 * 8  munichways_target as Soll_Massnahmen	
 * 9  munichways_measure_category_link as Massnahmen_Kategorie_Link
-* 10 munichways_status_implementation as Status_Umsetzung	
-* 11 munichways_district_link as Bezirk_Link	
-* 12 munichways_neuralgic_point as Neuralgischer_Punkt	
-* 13 munichways_links as Links
+* 10 munichways_status_implementation as Status_Umsetzung
+* 11 munichways_net_type_target	
+* 12 munichways_district_link as Bezirk_Link	
+* 13 munichways_neuralgic_point as Neuralgischer_Punkt	
+* 14 munichways_links as Links
 
---> MW 13 Felder
---> OSM + MunichWays: 23 Felder
+--> color + 10 OSM + 14 MunichWays: 25 Felder
+--> 3 nicht verwendet: munichways_happy_bike_level, munichways_color, munichways_net_type_target
 
 ## App MunichWays V07
 [build_radlvorrangnetz_app_v07.py](https://github.com/MunichWays/radlvorrangnetz-export/blob/main/scripts/build_radlvorrangnetz_app_v07.py) - V20 nach app_v07:
