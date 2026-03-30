@@ -1,4 +1,14 @@
 # Feldbeschreibung V20.geojson
+
+Beispiel aus **IST_RadlVorrangNetz_MunichWays_V20.geojson**
+
+``
+{"type":"Feature","geometry":{"type":"LineString","coordinates":[[11.4082319,48.1754389],[11.4082248,48.1752599],[11.4081789,48.1750815],[11.4080943,48.1748656],[11.4078605,48.1742748],[11.4075922,48.1736733],[11.4073544,48.1731729],[11.4072599,48.1729741],[11.4072107,48.172877],[11.4070826,48.1726078],[11.4069699,48.1723252],[11.4069636,48.1721879],[11.4069707,48.1720702],[11.4069852,48.1720149],[11.407024,48.1719204],[11.4070723,48.1718298]]},"properties":{"osm_id":"2080702","osm_name":"Altostraße","osm_class_bicycle":"-2","osm_smoothness":"good","osm_surface":"asphalt","osm_highway":"secondary","osm_lit":"yes","munichways_id":"LHM-West.BA22_13104","munichways_name":"Altostraße (Schrimpfstr. bis Sigererstr)","munichways_happy_bike_level":"sehr stressig","munichways_color":"schwarz","munichways_mapillary_link":"https://www.mapillary.com/app/?pKey=147463230717937","munichways_route_link":"<a href=\"https://www.munichways.de/unsere-radlvorrang-strecken/\" target=\"_blank\">-n/a-Alle-Wege </a>","munichways_net_type_plan":"5_Anbindung-Alle-Wege","munichways_net_type_target":"5_Anbindung-Alle-Wege","munichways_current":"Viel befahrene Verbindungsstraße Aubing-Lochhausen-Münchner Westen.\n Einseitiger Fußweg - Fahrräder frei","munichways_target":"Fußweg mit 2-Richtungs Radweg","munichways_measure_category_link":"<a href=\"https://github.com/MunichWays/bike-infrastructure/wiki/breiter-Radweg\" target=\"_blank\">geschützter Radweg </a>","munichways_description":"Querstraßen. zu Fuß Gehende.","munichways_status_implementation":"offen","munichways_district_link":"<a href=\"https://www.munichways.de/bezirksausschuesse/\" target=\"_blank\"> BA22 Aubing-Lochhausen-Langwied</a>","munichways_neuralgic_point":"-","munichways_links":"<p><p><a href=\"https://www.munichways.de/unsere-radlvorrang-strecken/\" target=\"_blank\">MunichWays Strecken</a></p> <p><a href=\"https://www.komoot.de/user/munichways/collections\" target=\"_blank\">komoot Navigation</a></p> <p>_____ </p><br> </br>","munichways_mw_rv_route":"-","color":"black"}}
+``
+
+* geometry --> type LineString coordinates
+
+properties:
 * osm_id
 * osm_name
 * osm_class_bicycle
