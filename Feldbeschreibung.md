@@ -140,7 +140,9 @@ davon im Detailfenster benutzt:
 **MW_RV_Strecke** as IST_RadlVorrangNetz (ungleich '-' = Filter IST RadlVorrang-Netz)
 
 # Masterlisten App
-Masterliste Reiter Webapp für Masterlisten App zum mappen OSM/Masterliste
+[Masterliste ](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) Reiter **Webapp** für Masterlisten App zum mappen OSM/Masterliste
+- Spaltenreihenfolge nicht ändern, ohne Überschrift, nicht ändern!
+
 Feste Spaltenreihenfolge:
 * 1 A MunichWays_Id, Index 0
 * 2 B Name, Index 1
