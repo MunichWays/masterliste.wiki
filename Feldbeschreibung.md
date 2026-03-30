@@ -97,119 +97,33 @@ properties: {
 --> MW 13 Felder
 --> OSM + MunichWays: 23 Felder
 
-## Carto
-optional Carto:
-* 14 Netztyp_Plan 	--> optional in Carto, nicht in MunichWays App
-* 15 Netztyp_Ziel	--> optional in Carto, nicht in MunichWays App	
-	  
-```SQL
-select geom
-, osm_id
-, case when osm_class_bicycle=3 then '3 = hervorragend = grün'
-       when osm_class_bicycle=2 then '2 = gemütlich = grün'
-       when osm_class_bicycle=1 then '1 = durchschnittlich = gelb'
-       when osm_class_bicycle=0 then '0 = keine Aussage'
-       when osm_class_bicycle=-1 then '-1 = stressig = rot'
-       when osm_class_bicycle=-2 then '-2 = sehr stressig = schwarz'
-       when osm_class_bicycle=-3 then '-3 = Unter allen Umständen vermeiden = schwarz'
-       when osm_class_bicycle is null then ''
-  else 'ungültiger Wert'
-  End class_bicycle
-, osm_name
-, osm_smoothness	
-, osm_surface
-, osm_bicycle
-, osm_highway
-, osm_lit
-, osm_width
-, access 
-, munichways_id
-, munichways_name
-, munichways_route_link
-, munichways_mw_rv_route
-, munichways_current
-, munichways_mapillary_link
-, munichways_description
-, munichways_target
-, munichways_measure_category_link
-, munichways_net_type_plan
-, munichways_net_type_target
-, munichways_status_implementation
-, munichways_district_link
-, munichways_neuralgic_point
-, munichways_links
-from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20`
-```
-
-### Carto Info Panel
-
-```HTML
-<div class="CDB-SidePanelContent">
-  <div>{{munichways_name}}</div>
-  <dl>
-    <div>
-    <dt>Straßenansicht klick mich</dt>
-      <a target="_blank" href="{{munichways_mapillary_link}}"> <img width="175" src="https://www.munichways.de/img/Mapillary_Split_Odeonsplatz.png"></a>
-    </div>
-    <div>
-      <dt>OSM ID:</dt>
-      <dd>{{osm_id}}</dd>
-      <dt>class_bicycle (Happy Bike Level):</dt>
-      <dd>{{class_bicycle}}</dd>
-      <dt>OSM  Name:</dt>
-      <dd>{{osm_name}}</dd>
-      <dt>OSM  Smoothness (Ebenheit):</dt>
-      <dd>{{osm_smoothness}}</dd>
-      <dt>OSM Surface (Oberfläche):</dt>
-      <dd>{{osm_surface}}</dd>
-      <dt>OSM bicycle (Erlaubnis):</dt>
-      <dd>{{osm_bicycle}}</dd>
-      <dt>OSM Highway (Straßentyp):</dt>
-      <dd>{{osm_highway}}</dd>
-      <dt>OSM Lit (beleuchtet):</dt>
-      <dd>{{osm_lit}}</dd>
-      <dt>OSM Width (Breite):</dt>
-      <dd>{{osm_width}}</dd>
-      <dt>OSM Access (Zugang):</dt>
-      <dd>{{osm_access}}</dd>
-    </div>
-    <div>
-      <dt>MunichWays ID:</dt>
-      <dd>{{munichways_id}}</dd>
-      <dt>MunichWays Name:</dt>
-      <dd>{{munichways_name}}</dd>
-      <dt>Strecken Link:</dt>
-      <dd>{{munichways_route_link}}</dd>
-      <dt>Ist Radlvorrang Netz:</dt>
-      <dd>{{munichways_mw_rv_route}}</dd>
-      <dt>Ist Situation:</dt>
-      <dd>{{munichways_current}}</dd>
-      <dt>Mapillary Link:</dt>
-      <dd><a target="_blank" href="{{munichways_mapillary_link}}">Mapillary Straßenansicht</a></dd>
-      <dt>Beschreibung:</dt>
-      <dd>{{munichways_description}}</dd>
-      <dt>Soll Massahmen:</dt>
-      <dd>{{munichways_target}}</dd>
-      <dt>Massnahmen Kategorie Link:</dt>
-      <dd>{{munichways_measure_category_link}}</dd>
-      <dt>Netztyp Plan:</dt>
-      <dd>{{munichways_net_type_plan}}</dd>
-      <dt>Netztyp Ziel:</dt>
-      <dd>{{munichways_net_type_target}}</dd>
-      <dt>Status Umsetzung:</dt>
-      <dd>{{munichways_status_implementation}}</dd>
-      <dt>Bezirk Link:</dt>
-      <dd>{{munichways_district_link}}</dd>
-      <dt>Neuralgischer Punkt:</dt>
-      <dd>{{munichways_neuralgic_point}}</dd>
-      <dt>Links:</dt>
-      <dd>{{munichways_links}}</dd>
-    </div>
-  </dl>
-</div>
-```
-
 ## App MunichWays V07
+[build_radlvorrangnetz_app_v07.py](https://github.com/MunichWays/radlvorrangnetz-export/blob/main/scripts/build_radlvorrangnetz_app_v07.py) - V20 nach app_v07:
+
+* *"cartodb_id": 0,*
+* "name": name,
+* *"strecke": None,*
+* "mw_rv_strecke": MW_RV_Strecke,
+* "ist_situation": ist_situation,
+* "happy_bike_level": happy_bike_level,
+* "soll_massnahmen": munichways_target,
+* "massnahmen_kategorie_link": massnahmen_kategorie_link,
+* "beschreibung": mw_description,
+* "munichways_id": mw_id,
+* "status_umsetzung": status_impl,
+* "links": mw_links,
+* "farbe": farbe,
+* "mapillary_img_id": mapillary_img_id,
+* *"bezirk_nummer": None,*
+* *"bezirk_name": None,*
+* *"netztyp_id": 4,*
+* "strecken_link": strecken_link,
+* "last_updated": last_updated,
+
+--> 19 Felder, davon 13 gefüllt
+
+davon im Detailfenster benutzt:
+
 * 1 Name
 * 2 Mapillary Vorschaubild
 * 3 streckenLink label: "Strecke"
@@ -220,7 +134,7 @@ from `carto-dw-ac-yq8go6t4.shared.IST_RadlVorrangNetz_MunichWays_V20`
 * 7 Beschreibung
 * 8 Munichways-Id
 * 9 Status-Umsetzung
-* 10 Bezirk
+* 10 Bezirk (immer leer)
 * 11 Link
 
-MW_RV_Strecke as IST_RadlVorrangNetz (ungleich '-' = Filter IST RadlVorrang-Netz)
+**MW_RV_Strecke** as IST_RadlVorrangNetz (ungleich '-' = Filter IST RadlVorrang-Netz)
