@@ -10,7 +10,8 @@
 * klicke im Terminal auf einen der beiden Links. Available on:
   http://192.168.178.20:8080
   http://127.0.0.1:8080
-* Du benötigst ggf. Berechtigung für die MunichWays Masterliste, Frage bei uns nach.
+* Du benötigst ggf. Berechtigung für die MunichWays [Masterliste ](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing), Frage bei uns nach.
+* Daten [Masterliste ](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) werden aus Reiter "webapp" gelesen
 
 ### Mappen / verknüpfen
 * [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
