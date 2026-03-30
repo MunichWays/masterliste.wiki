@@ -142,25 +142,25 @@ davon im Detailfenster benutzt:
 # Masterlisten App
 Masterliste Reiter Webapp für Masterlisten App zum mappen OSM/Masterliste
 Feste Spaltenreihenfolge:
-1 A MunichWays_Id, Index 0
-2 B Name, Index 1
-3 C IST_Situation
-4 D Farbe
-5 E SOLL_Maßnahmen
-6 F Beschreibung
-7 G Mapillary_Link
-8 H carto_geom
-9 I OSM weg ids (nicht wirklich genutzt? OSM wird aus OSM direkt geladen)
-10 J Zeile in osm_class_bicycle (kommt direkt aus OSM?)
-11 K Happy_Bike_Level
-12 L Links, Index 11
-13 M MW_RV_Strecke, Index 12
-14 N Netztyp_Plan, Index 13
-15 O Netztyp_Ziel, Index 14
-16 P Status_Umsetzung, Index 15
-17 Q Neuralgischer_Punkt, Index 16
-18 R Strassenansicht_klick_mich
-19 S Massnahmen_Kategorie_Link, Index 18
-20 T Strecken_Link, Index 19
-21 U Bezirk_link, Index 20
-22 V unique_id (in App index 21?)
+* 1 A MunichWays_Id, Index 0
+* 2 B Name, Index 1
+* 3 C IST_Situation
+* 4 D Farbe
+* 5 E SOLL_Maßnahmen
+* 6 F Beschreibung
+* 7 G Mapillary_Link
+* 8 H carto_geom
+* 9 I OSM weg ids (nicht wirklich genutzt? OSM wird aus OSM direkt geladen)
+* 10 J Zeile in osm_class_bicycle (kommt direkt aus OSM?)
+* 11 K Happy_Bike_Level
+* 12 L Links, Index 11
+* 13 M MW_RV_Strecke, Index 12
+* 14 N Netztyp_Plan, Index 13
+* 15 O Netztyp_Ziel, Index 14
+* 16 P Status_Umsetzung, Index 15
+* 17 Q Neuralgischer_Punkt, Index 16
+* 18 R Strassenansicht_klick_mich
+* 19 S Massnahmen_Kategorie_Link, Index 18
+* 20 T Strecken_Link, Index 19
+* 21 U Bezirk_link, Index 20
+* 22 V unique_id (in App index 21?)
