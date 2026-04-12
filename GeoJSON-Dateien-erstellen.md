@@ -40,6 +40,10 @@
 * Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/
 * oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
 
+## Radlnavi OSM aktualisieren
+Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
+* siehe https://github.com/MunichWays/radlnavi/wiki
+
 ### Github Action / workflow radlvorrangnetz-export (ab 2026 optional monatlich)
 Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 geoJSON Datei" vom Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
 * läuft automatisch jeden Sonntag um 17:00 Uhr UTC ` - cron: "0 17 * * 0"       # wöchentlich jeden Sonntag um 17:00 UTC (18 MEZ / 19 MESZ)`
@@ -76,10 +80,6 @@ Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 g
  sie wird später manuell durch umbenennen für die App aktiviert und getestet. **Wichtig: nie ohne App Test scharf schalten!**
   * alle weiteren Dateien aus **geojson_exports.zip** entpacken und ins Download (?) Verzeichnis hochladen (bestehende überschreiben oder in ***_YYYY-MM-DD.geojson** umbenennen): ALL_RadlVorrangNetz_Ist.geojson, NUR_RadlVorrangNetz_Ist.geojson, Status_Umsetzung_Radentscheid.geojson, ZIEL_RadlVorrangNetz.geojson
 * Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App)
-
-## Radlnavi OSM aktualisieren
-Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
-* siehe https://github.com/MunichWays/radlnavi/wiki
 
 ## uMaps Karten aktualisieren (optional)
 https://github.com/MunichWays/masterliste/wiki/uMap-Karten-aktualisieren
