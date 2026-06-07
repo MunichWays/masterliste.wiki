@@ -56,10 +56,11 @@ Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 g
 
 #### Erzeugte Dateien im geojson_exports.zip
    * **radlvorrangnetz_app_V07.geojson**
-   * **ALL_RadlVorrangNetz_Ist.geojson**
    * **NUR_RadlVorrangNetz_Ist.geojson**
+   * **ALL_RadlVorrangNetz_Ist.geojson**
    * **Status_Umsetzung_Radentscheid.geojson**
    * **ZIEL_RadlVorrangNetz.geojson**
+   * **Kategorie_Markierungen.geojson**
 
 ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 ~~* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**(?): https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml~~
