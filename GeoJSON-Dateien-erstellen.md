@@ -6,8 +6,13 @@
   * "Run workflow" rechts oben (läuft ca. 4-7 Minuten, nach Cache löschen ca. 10 Min.)
   * danach im abgeschlossenen workflow unter Artifacts die ZIP Datei **geojson** herunterladen und entpacken
     * die zuletzt erzeugte geojson.zip befindet sich unten in der Action selbst. 
-    * in der geojson.zip befindet sich die ca. 40Mb große Datei **IST_RadlVorrangNetz_MunichWays_V20.geojson**
-
+* in der geojson.zip befinden sich 5 Dateien (stand August 2026)
+  * 1 **happy_bike_level_munich_RV.geojson** --> 2 MB, nur Basisfelder ohne Details, nur RadlVorrangNetz in München > App im Speicher gehalten
+  * 2 **happy_bike_level_munich.geojson** --> 7 MB, nur Basisfelder in München > nicht in App 
+  * 3 **happy_bike_level_oberbayern.geojson** --> 10 MB, nur Basisfelder ohne Details, alle Strecken > App im Hintergrund nachgeladen  
+  * 4 **IST_RadlVorrangNetz_MunichWays_V20.geojson** --> 27 MB, mit allen Details, nur München > pp im Hintergrund nachgeladen  
+  * 5 **IST_RadlVorrangNetz_Oberbayern_V20.geojson** --> 37 MB, Maximaldatei, alles mit allen Details > nicht in App
+		  
 #### Alternativ mit lokaler Entwicklungsumgebung
 * Aufruf in deiner lokalen Entwicklungsumgebung: **`node create_geojson.mjs <zugangstoken>`** 
   * Das Zugangstoken findest du in der WebApp unten in der Mitte vom Bildschirm, klicke auf "Zugangstoken anzeigen"
@@ -19,7 +24,7 @@
 `done!`
 `PS C:\Users\Thomas\StudioProjects\masterliste>`
 
-### IST_RadlVorrangNetz_MunichWays_V20.geojson ins ftp-Verzeichnis hochladen
+### Alle Dateien ins ftp-Verzeichnis hochladen
 * per FTP-Client (Linux - Windows FileZilla?) an Server 92.205.96.52 anmelden
   * FTP Verzeichnis auswählen: **/munways/2/App** (= Webspace https://www.munichways.de/App)
   * die bestehende IST_RadlVorrangNetz_MunichWays_V20 in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
@@ -27,18 +32,17 @@
 * Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App)
 * ~~alt siehe Carto Beschreibung ["Upload auf Webserver und Download-Verzeichnis im Google-Drive"] (https://github.com/MunichWa(?)ys/Carto/wiki/Datasets-Update-Anleitung)~~
 
-### IST_RadlVorrangNetz_MunichWays_V20.geojson ins Google-Drive Download-Verzeichnis hochladen
+### Alle Dateien ins Google-Drive Download-Verzeichnis hochladen
 * Google Drive: [\MunichWays_Dateien_geteilt\RadlVorrang-Netz\Download](https://drive.google.com/drive/folders/1u4Q1dyMuB1n0j2_YgQxiK_xfLVC1VYE9?usp=sharing) -> Anmeldund notwendig!
-  * die **bestehende** "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei im Download_Verzeichnis in ***_YYYY-MM-DD.geojson** umbenennen - **YYYY-MM-DD ist das Datum der Erstellung!**
-  * die **neue erstellte* "**IST_RadlVorrangNetz_MunichWays_V20.geojson**" Datei ins Google-Drive Download-Verzeichnis hochladen 
+  * die neu erstellten Dateien ins Google-Drive Download-Verzeichnis hochladen 
 
-### Datei in Carto neu importieren
-* neues Carto ab 2024: https://pinea.app.carto.com/
-* gehe zum Menü "Data Explorer und klicke auf "Import data"
-* wähle lokale Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"
-* Destination Verzeichnis "CARTO Data Warehouse -> Organization data -> shared". Bestehende Datei ersetzen
-* Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/
-* oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)
+~~### Datei in Carto neu importieren~~
+* Carto 2 von 2024 bis 2026: https://pinea.app.carto.com/
+~~* gehe zum Menü "Data Explorer und klicke auf "Import data"~~
+~~* wähle lokale Datei "**IST_RadlVorrangNetz_MunichWays_V20.geojson**"~~
+~~* Destination Verzeichnis "CARTO Data Warehouse -> Organization data -> shared". Bestehende Datei ersetzen~~
+~~* Danach Karte testen (Aktualisierung kann einige Zeit dauern): IST-RadlVorrang-Netz: https://www.munichways.de/karte-radlvorrangnetz/~~
+~~* oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)~~
 
 ### Radlnavi OSM aktualisieren
 Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
