@@ -1,10 +1,12 @@
 Die Webapp liest Daten aus der [MunichWays Masterliste](https://docs.google.com/spreadsheets/d/1PZ_4oEh7ycMILtyvlzan2lax4qjPPQeQLvmxTJbDpds/edit?usp=sharing) der Sheets
-* osm_class_bicycle ? mittlerweile direkt von OSM?
+* osm_class_bicycle ist mittlerweile direkt von OSM
 * webapp: lookup der benötigten Felder aus Sheet "Maßnahmen"
 * geom_carto (indirekt geom nach Spalte H in sheet webapp)
 
-# OSM und Carto Daten aktualisieren 
-Falls noch größere Änderungen der Carto Linien gemacht werden. Sollte nicht mehr erforderlich sein. Neue Linien können direkt in der App Masterliste aus OSM geladen werden und mit neuen Einträgen in der Masterlichte gemappt werden. Eine Carto_db_id ist nicht mehr nötig. 
+# OSM und Linien aktualisieren 
+Neue Linien können direkt in der App Masterliste aus OSM geladen werden und mit neuen Einträgen in der Masterlichte gemappt werden. Eine Carto_db_id ist nicht mehr nötig. 
+
+Carto Teil, nicht mehr benutzt ab 2026:
 * gehe zu [BigQuery in Carto](https://console.cloud.google.com/bigquery?project=carto-dw-ac-yq8go6t4&ws=!1m0)
 * gehe zur gespeicherten Abfrage "csv-export-in-masterliste
 
