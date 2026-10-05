@@ -45,10 +45,12 @@
 ~~* oder [Karte OSM-Carto-Abgleich](https://pinea.app.carto.com/map/18d68cf1-e4cf-454d-8fcc-c24b37e2f438)~~
 
 ### Radlnavi OSM aktualisieren
-Die Aktualisierung der OSM Daten vom RadlNavi kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
+Die Aktualisierung vom MunichWays-RadlNavi ist automatisiert. Diese kann über GitHub Actions optional manuell getriggert werden. 
+* gehe zur Actions Seite: https://github.com/MunichWays/munichways-radlnavi
 * siehe https://github.com/MunichWays/radlnavi/wiki
 
-## Github Action / workflow radlvorrangnetz-export (ab 2026 optional monatlich)
+## Github Action / workflow radlvorrangnetz-export für uMap und Co
+(ab 2026 optional manuell)
 Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 geoJSON Datei" vom Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
 * läuft automatisch jeden Sonntag um 17:00 Uhr UTC ` - cron: "0 17 * * 0"       # wöchentlich jeden Sonntag um 17:00 UTC (18 MEZ / 19 MESZ)`
 [export.yml](https://github.com/MunichWays/radlvorrangnetz-export/blob/main/.github/workflows/export.yml)
