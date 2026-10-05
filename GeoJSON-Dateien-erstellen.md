@@ -55,7 +55,9 @@ Die Aktualisierung vom MunichWays-RadlNavi ist automatisiert. Diese kann über G
 Der Workflow "Build RadlVorrangNetz App GeoJSON" liest die oben erstellte "V20 geoJSON Datei" vom Webspace: https://www.munichways.de/App/ (= FTP Verzeichnis: /munways/2/App) und erstellt daraus verschiedene weitere geojson Dateien für verschiedene Anwendungsfälle.
 * läuft automatisch jeden Sonntag um 17:00 Uhr UTC ` - cron: "0 17 * * 0"       # wöchentlich jeden Sonntag um 17:00 UTC (18 MEZ / 19 MESZ)`
 [export.yml](https://github.com/MunichWays/radlvorrangnetz-export/blob/main/.github/workflows/export.yml)
-beachte: tatsächlich läuft es erst Montag vormittags aus ungeklärter Ursache (stand Oktober 2026)
+
+beachte: tatsächlich läuft es erst **Montag vormittags** aus ungeklärter Ursache (stand Oktober 2026)
+
 * manuell erstellen: gehe zu https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml (workflow "Build RadlVorrangNetz App GeoJSON")
   * "Run workflow" rechts oben (läuft ca. 4-7 Minuten)
   * Danach im abgeschlossenen workflow unter Artifacts die ZIP Datei **geojson_exports** herunterladen und entpacken 
