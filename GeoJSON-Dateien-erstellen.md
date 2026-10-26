@@ -66,12 +66,15 @@ beachte: tatsächlich läuft es erst **Montag vormittags** aus ungeklärter Ursa
     * in der geojson_exports.zip befinden sich die fünf *.geojson Dateien
 
 #### Erzeugte Dateien im geojson_exports.zip
-   * **radlvorrangnetz_app_V07.geojson**
    * **NUR_RadlVorrangNetz_Ist.geojson**
    * **ALL_RadlVorrangNetz_Ist.geojson**
    * **Status_Umsetzung_Radentscheid.geojson**
    * **ZIEL_RadlVorrangNetz.geojson**
    * **Kategorie_Markierungen.geojson**
+   * **Kategorie_Fussverkehr_Getrennt.geojson**
+
+   ~~* **radlvorrangnetz_app_V07.geojson**~~
+
 
 ([ohne postgreSQL DB im Carto alt](https://github.com/MunichWays/Carto/wiki/Carto-alt:-Datasets-Update-Anleitung)).
 ~~* Repo **radlvorrangnetz-export** öffnen > Tab Actions > Workflow build **"RadlVorrangNetz App GeoJSON"**(?): https://github.com/MunichWays/radlvorrangnetz-export/actions/workflows/export.yml~~
