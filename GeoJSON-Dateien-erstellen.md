@@ -11,8 +11,8 @@
   * 1 **happy_bike_level_munich_RV.geojson** --> 2 MB, nur Basisfelder ohne Details, nur RadlVorrangNetz in München > App im Speicher gehalten
   * 2 **happy_bike_level_munich.geojson** --> 7 MB, nur Basisfelder in München > nicht in App 
   * 3 **happy_bike_level_oberbayern.geojson** --> 10 MB, nur Basisfelder ohne Details, alle Strecken > App im Hintergrund nachgeladen  
-  * 4 **IST_RadlVorrangNetz_MunichWays_V20.geojson** --> 27 MB, mit allen Details, nur München > pp im Hintergrund nachgeladen  
-  * 5 **IST_RadlVorrangNetz_Oberbayern_V20.geojson** --> 37 MB, Maximaldatei, alles mit allen Details > nicht in App
+  * 4 **IST_RadlVorrangNetz_MunichWays_V20.geojson** --> 27 MB, mit allen Details, nur München > App im Hintergrund nachgeladen  
+  * 5 **IST_RadlVorrangNetz_Oberbayern_V20.geojson** --> 37 MB, Maximaldatei, alles mit allen Details > nicht in App aber in RadlNavi
 		  
 #### Alternativ mit lokaler Entwicklungsumgebung
 * Aufruf in deiner lokalen Entwicklungsumgebung: **`node create_geojson.mjs <zugangstoken>`** 
